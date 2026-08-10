@@ -12,6 +12,7 @@ students = [
     {"name": "Rahul Sharma", "roll": "A003", "marks": 92, "grade": "A+"},
     {"name": "Sneha Desai", "roll": "A004", "marks": 61, "grade": "C"},
     {"name": "Vikram More", "roll": "A005", "marks": 79, "grade": "B+"},
+    {"name": "Dnyaneshwar Wajire", "roll": "A006", "marks": 85, "grade": "A"},
 ]
 
 @app.route('/')
